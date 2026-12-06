@@ -5,7 +5,7 @@ int main() {
     ssize_t n;
     while ((n = read(STDIN_FILENO, buf, sizeof(buf))) > 0) {
         for (ssize_t i = 0; i < n; ++i) {
-            if (buf[i] == ' ' || buf[i] == '\t' || buf[i] == '\n') {
+            if (buf[i] == ' ' || buf[i] == '\t') {
                 buf[i] = '_';
             }
         }
