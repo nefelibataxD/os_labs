@@ -9,3 +9,6 @@
 g++ -std=c++11 child1.cpp -o child1
 g++ -std=c++11 child2.cpp -o child2
 g++ -std=c++11 parent.cpp -o parent
+```
+```bash
+./parent
