@@ -1,0 +1,6 @@
+job1 : none : echo job1_ok
+job2 : none : echo job2_ok
+job3 : none : echo job3_ok
+job4 : job1,job2 : echo job4_ok
+job5 : job3 : echo job5_ok
+job6 : job4,job5 : echo job6_ok
