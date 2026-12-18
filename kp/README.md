@@ -20,3 +20,8 @@ job3 : none : echo job3_ok
 job4 : job1,job2 : echo job4_ok
 job5 : job3 : echo job5_ok
 job6 : job4,job5 : echo job6_ok
+```
+Сборка
+```
+g++ -std=c++11 dag.cpp -o dag
+./dag jobs.txt
